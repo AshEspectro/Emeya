@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Agriculture intelligente EMEYA">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#dff4e1"/>
+      <stop offset="0.58" stop-color="#fff7d8"/>
+      <stop offset="1" stop-color="#e5f1e3"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" x2="1">
+      <stop offset="0" stop-color="#1E7D32"/>
+      <stop offset="1" stop-color="#115322"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1340" cy="180" r="92" fill="#F9A825"/>
+  <path d="M0 680 C260 590 455 650 690 610 C980 560 1170 610 1600 500 L1600 1000 L0 1000 Z" fill="url(#ground)"/>
+  <g opacity="0.88">
+    <path d="M215 650 L585 305 L955 650 Z" fill="none" stroke="#ffffff" stroke-width="24"/>
+    <path d="M585 305 L585 650" stroke="#ffffff" stroke-width="16"/>
+    <path d="M305 650 L585 390 L865 650" fill="none" stroke="#ffffff" stroke-width="12"/>
+    <path d="M1080 690 L1350 420 L1540 690" fill="none" stroke="#ffffff" stroke-width="20"/>
+    <path d="M1350 420 L1350 690" stroke="#ffffff" stroke-width="12"/>
+  </g>
+  <g fill="#F9A825">
+    <circle cx="540" cy="690" r="16"/>
+    <circle cx="615" cy="720" r="16"/>
+    <circle cx="690" cy="690" r="16"/>
+    <circle cx="765" cy="720" r="16"/>
+    <circle cx="840" cy="690" r="16"/>
+  </g>
+  <g fill="none" stroke="#C62828" stroke-width="10" stroke-linecap="round">
+    <path d="M210 810 C385 735 515 735 690 810"/>
+    <path d="M760 835 C970 745 1110 760 1320 835"/>
+  </g>
+  <g>
+    <circle cx="1030" cy="640" r="40" fill="#212121"/>
+    <path d="M990 695 C1010 650 1060 650 1080 695 L1098 805 L972 805 Z" fill="#C62828"/>
+    <circle cx="1170" cy="620" r="34" fill="#212121"/>
+    <path d="M1135 672 C1150 635 1192 635 1208 672 L1225 790 L1118 790 Z" fill="#F9A825"/>
+    <rect x="930" y="805" width="340" height="26" rx="13" fill="#ffffff" opacity="0.9"/>
+  </g>
+</svg>
